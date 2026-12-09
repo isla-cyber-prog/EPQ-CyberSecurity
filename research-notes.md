@@ -53,6 +53,18 @@ Penetration testing is an authorised simulation of a cyber-attack carried out to
 - Only represents a snapshot in time
 - Cannot guarantee complete protection
 
+### Types of penetration testing:
+
+- Black-box testing
+- White-box testing
+-Grey-box testing
+
+### Common stages:
+- Planning and reconnaissance
+- Scanning
+- Exploitation
+- Reporting
+  
 ---
 
 ## Vulnerability Assessments
@@ -85,3 +97,37 @@ Educates employees about phishing, passwords and safe online behaviour.
 
 - Requires continuous training
 - Human mistakes can still occur
+
+---
+
+## Additional cybersecurity measures to compare against
+
+### Firewalls
+
+#### Advantages
+- Blocks unauthorised access
+- Can filter malicious traffic
+
+#### Limitations
+- Cannot stop insider threats
+- Requires proper configuration
+
+### Intrusion Detection and Prevention Systems (IDS/IPS)
+
+#### Advantages
+- Monitors network activity
+- Detects suspicious behaviour
+
+#### Limitations
+- Can generate false positives
+- Requires ongoing monitoring
+
+### Multi-Factor Authentication (MFA)
+
+#### Advantages
+- Reduces risk from stolen passwords
+- Relatively inexpensive
+
+#### Limitations
+- Can inconvenience users
+- Not effective against all attacks
