@@ -153,35 +153,35 @@ The main resources I will use include:
 
 ## Action Plan and Deadlines
 
-# 7 December 2026 - Complete Log 3 (Planning Review), finalise my project objectives and complete the overall essay structure.
+ - 7 December 2026 - Complete Log 3 (Planning Review), finalise my project objectives and complete the overall essay structure.
 
-# 22 December 2026 - Complete a detailed essay plan and organise all research evidence, including my six evaluated sources, TryHackMe investigation, DBIR analysis and Binance case study.
+ - 22 December 2026 - Complete a detailed essay plan and organise all research evidence, including my six evaluated sources, TryHackMe investigation, DBIR analysis and Binance case study.
 
-# 31 January 2027 - Complete the first draft of the background sections of the essay, including what penetration testing is, its strengths, limitations, legal and ethical considerations, and comparisons with other cybersecurity measures.
+ - 31 January 2027 - Complete the first draft of the background sections of the essay, including what penetration testing is, its strengths, limitations, legal and ethical considerations, and comparisons with other cybersecurity measures.
 
-# 8 February 2027 - Complete the resource evaluation deadline and submit the draft background research / literature review section.
+ - 8 February 2027 - Complete the resource evaluation deadline and submit the draft background research / literature review section.
 
-# 12 February 2027 - Meet with my supervisor for the Mid-Project Review and discuss my progress.
+ - 12 February 2027 - Meet with my supervisor for the Mid-Project Review and discuss my progress.
 
-# 22 February 2027 - Complete Log 4 (Mid-Project Review).
+ - 22 February 2027 - Complete Log 4 (Mid-Project Review).
 
-# 1 March 2027 - Complete and submit the draft Discussion and Analysis section of the essay.
+ - 1 March 2027 - Complete and submit the draft Discussion and Analysis section of the essay.
 
-### 12 March 2027 - Attend the discussion and analysis feedback meeting with my supervisor and record any actions resulting from the feedback.
+ - 12 March 2027 - Attend the discussion and analysis feedback meeting with my supervisor and record any actions resulting from the feedback.
 
-# 22 March 2027 - Complete Log 5 (Product Review).
+ - 22 March 2027 - Complete Log 5 (Product Review).
 
-# 14 May 2027 - Submit my completed essay draft to my supervisor and attend the final feedback meeting.
+ - 14 May 2027 - Submit my completed essay draft to my supervisor and attend the final feedback meeting.
 
-# 28 May 2027 - Complete and submit my final EPQ essay.
+ - 28 May 2027 - Complete and submit my final EPQ essay.
 
-# 11 June 2027 - Complete Log 6 (Presentation Record) and finalise my presentation materials.
+ - 11 June 2027 - Complete Log 6 (Presentation Record) and finalise my presentation materials.
 
-# 14 June 2027 - Deliver my EPQ presentation.
+ - 14 June 2027 - Deliver my EPQ presentation.
 
-# 28 June 2027 - Complete Log 7 (Summary and Reflection).
+ - 28 June 2027 - Complete Log 7 (Summary and Reflection).
 
-# 2 July 2027 - Submit all final EPQ documentation, including my essay, presentation and production logs.
+ - 2 July 2027 - Submit all final EPQ documentation, including my essay, presentation and production logs.
 
 ---
 
