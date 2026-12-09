@@ -195,3 +195,27 @@ This planning stage helped me organise my research more effectively and develop 
 
 <img width="341" height="407" alt="Screenshot 2026-11-24 195628" src="https://github.com/user-attachments/assets/cee29986-bb0a-4c7c-a6c0-3f1c88a44f23" />
 
+---
+
+## Literature Review Completed
+
+I completed the first draft of my literature review using six academic and industry sources. While reviewing the literature, I discovered that there is significant debate about whether penetration testing is effective enough to be used as a standalone cyber-security defence. Although several sources strongly supported penetration testing, BitSight (2026) highlighted important limitations, particularly regarding human-focused attacks and the point-in-time nature of penetration testing. This helped me realise that my project is not simply about whether penetration testing is useful, but whether it can be considered the most effective method of protection when compared with other cyber-security measures.
+
+---
+
+## Essay Plan Created
+
+I created a detailed essay plan linked directly to each of my project objectives. This helped me organise my academic research, practical investigation, DBIR analysis and Binance case study into a logical structure. Creating the plan showed me that the strongest part of my project is likely to be the comparison between academic research and practical evidence. It also helped me ensure that every objective will be addressed within the final essay.
+
+---
+
+## Reflection on Project Development
+
+Looking back at my earlier research, I originally expected my project to prove that penetration testing was the most effective cyber-security defence available. However, my literature review, DBIR analysis and Binance case study have encouraged me to take a more balanced approach. I now believe the key question is whether penetration testing should be viewed as a standalone defence or as part of a wider security strategy. This change in perspective has strengthened my project because it encourages evaluation rather than simply supporting my original assumption.
+
+---
+
+## CRAAP test
+
+<img width="640" height="319" alt="image" src="https://github.com/user-attachments/assets/8fa04dcd-1849-441a-a8cd-6cede2af7306" />
+
