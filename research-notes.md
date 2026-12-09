@@ -131,3 +131,29 @@ Educates employees about phishing, passwords and safe online behaviour.
 #### Limitations
 - Can inconvenience users
 - Not effective against all attacks
+
+---
+
+## Relevance to Research Question
+
+### Penetration Testing
+- Proactively identifies vulnerabilities.
+- Helps organisations address weaknesses before attacks occur.
+- However, it does not provide continuous protection.
+
+### Security Awareness Training
+- Addresses human factors that penetration testing cannot prevent.
+- May reduce phishing success rates.
+
+--- 
+
+## TryHackMe - Guided Pentest: Web
+
+- Observed how vulnerabilities can be identified and exploited in a controlled environment.
+- Demonstrated the value of penetration testing for finding security weaknesses.
+- Showed that vulnerabilities must still be fixed after discovery.
+
+## TryHackMe - Security Analyst Intro
+
+- Learned how monitoring and detection help identify attacks in real time.
+- Suggested that penetration testing alone is insufficient without defensive monitoring.
