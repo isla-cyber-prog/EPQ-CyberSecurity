@@ -187,7 +187,7 @@ The main resources I will use include:
 
 ## Time Management
 
-To manage the project alongside my A-Level studies, I will use a Gantt chart to monitor deadlines and track progress. I will continue updating production logs and journal entries to record developments and reflections throughout the project.
+To manage the project alongside my A-Level studies, I will monitor deadlines and track progress. I will continue updating production logs and journal entries to record developments and reflections throughout the project.
 
 All research notes, source evaluations and project documents will be stored digitally so that evidence can be accessed efficiently during the writing process.
 
