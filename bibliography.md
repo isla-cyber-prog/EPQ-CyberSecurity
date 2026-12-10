@@ -65,7 +65,7 @@ Verizon. Data Breach Investigations Report (DBIR).
 https://www.verizon.com/business/resources/reports/dbir/
 
 Binance Cyberattack 2026 Case Study.
-https://capsglobals.com/blog/2026-binance-hack-case-study
+https://www.forbes.com/sites/digital-assets/2026/10/30/binances-63-billion-hack-started-with-one-engineers-laptop/
 
 TryHackMe Practical Investigation
 Nmap — https://tryhackme.com/room/furthernmap
