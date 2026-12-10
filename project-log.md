@@ -219,5 +219,3 @@ Looking back at my earlier research, I originally expected my project to prove t
 
 ## CRAAP test
 
-<img width="640" height="319" alt="image" src="https://github.com/user-attachments/assets/8fa04dcd-1849-441a-a8cd-6cede2af7306" />
-
