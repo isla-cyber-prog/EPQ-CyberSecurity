@@ -35,7 +35,7 @@ https://cybersecurity.bournemouth.ac.uk/wp-content/papercite-data/pdf/fami15.pdf
 Octopus (2025). Ethical Hacking: Navigating Legal and Ethical Boundaries in Cyber Security.
 https://octopus.ac/publications/defp-cw08
 
-## Industry Sources##
+## Industry Sources
 
 BitSight. Penetration Testing vs. Continuous Security Monitoring: What Point-in-Time Tests Miss.
 https://www.bitsight.com/guides/penetration-testing-vs-continuous-security-monitoring-what-point-in-time-tests-miss
