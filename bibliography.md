@@ -20,15 +20,15 @@ https://ijcsmc.com/docs/papers/August2025/V14I8202506.pdf
 
 Valli, C., Woodward, A., Hannay, P., & Johnstone, M. N. (2014). Why penetration testing is a limited use choice for sound cyber security practice.
 Proceedings of the Conference on Digital Forensics, Security and Law, pp. 139–144.
-https://ro.ecu.edu.au/cgi/viewcontent.cgi?article=1058&context=adfsl
+https://ro.ecu.edu.au/cgi/viewcontent.cgi?article=1838&context=ecuworkspost2013&googsrc=ai-uk
 
 COMPUSOFT (2014). Penetration Testing: A Review.
 COMPUSOFT: An International Journal of Advanced Computer Technology, 3(4), pp. 752–757.
-https://www.compusoftjournal.org/uploads/3/4/0/0/3400283/compusoft_3_4_2014_752-757.pdf
+https://www.google.com/url?sa=i&source=web&rct=j&url=https://ijact.in/index.php/j/article/download/642/623/1226?googsrc%3Dai-uk&ved=2ahUKEwjU-cC4t8mYAxWzYkEAHZCUIw4Qy_kOegYIAggqEAA&opi=89978449&cd&psig=AOvVaw2sbl6cvmJDM9ZDVNd29nO6&ust=1797012519963000
 
 Faily, S., McAlaney, J., & Iacob, C. (2015). Ethical Dilemmas and Dimensions in Penetration Testing.
 Proceedings of HAISA 2015, Bournemouth University.
-https://cybersecurity.bournemouth.ac.uk/wp-content/papercite-data/pdf/fami15.pdf
+https://www.google.com/url?sa=i&source=web&rct=j&url=https://cybersecurity.bournemouth.ac.uk/wp-content/papercite-data/pdf/fami15.pdf?googsrc%3Dai-uk&ved=2ahUKEwjgnNuBuMmYAxWJb0EAHaIOEjoQy_kOeggIAggACBgQEg&opi=89978449&cd&psig=AOvVaw2XiIn1HaDQIAQ_-eqjiTs0&ust=1797012673408000
 
 ## Legal and Ethical Sources
 
@@ -41,22 +41,23 @@ BitSight. Penetration Testing vs. Continuous Security Monitoring: What Point-in-
 https://www.bitsight.com/guides/penetration-testing-vs-continuous-security-monitoring-what-point-in-time-tests-miss
 
 National Cyber Security Centre (NCSC). (2026). Adversary simulation: what you need to know.
-https://www.ncsc.gov.uk/guidance/adversary-simulation-what-you-need-to-know
+https://www.google.com/url?sa=i&source=web&rct=j&url=https://www.ncsc.gov.uk/guidance/adversary-simulation-what-you-need-to-know?googsrc%3Dai-uk&ved=2ahUKEwjgnNuBuMmYAxWJb0EAHaIOEjoQy_kOeggIAggACBgQBg&opi=89978449&cd&psig=AOvVaw2XiIn1HaDQIAQ_-eqjiTs0&ust=1797012673408000
 
 Cymulate Cybersecurity Research (2026). Continuous Threat Exposure Management (CTEM) vs. Penetration Testing.
-https://cymulate.com/blog/xspm-and-pen-testing/
+https://www.google.com/url?sa=i&source=web&rct=j&url=https://cymulate.com/blog/xspm-and-pen-testing/?googsrc%3Dai-uk&ved=2ahUKEwjgnNuBuMmYAxWJb0EAHaIOEjoQy_kOeggIAggACBgQCA&opi=89978449&cd&psig=AOvVaw2XiIn1HaDQIAQ_-eqjiTs0&ust=1797012673408000
 
 DeepStrike Security Research (2026). Penetration Testing Statistics 2026: Market, Costs & Trends.
-https://deepstrike.io/blog/penetration-testing-statistics
+https://www.google.com/url?sa=i&source=web&rct=j&url=https://deepstrike.io/blog/penetration-testing-statistics?googsrc%3Dai-uk&ved=2ahUKEwjgnNuBuMmYAxWJb0EAHaIOEjoQy_kOeggIAggACBgQCg&opi=89978449&cd&psig=AOvVaw2XiIn1HaDQIAQ_-eqjiTs0&ust=1797012673408000
 
 Kaplan-Moss, J. (2017). Don't include social engineering in penetration tests.
-https://jacobian.org/2017/jun/27/social-engineering-pentests/
+https://www.google.com/url?sa=i&source=web&rct=j&url=https://jacobian.org/2017/jun/27/social-engineering-pentests/?googsrc%3Dai-uk&ved=2ahUKEwjgnNuBuMmYAxWJb0EAHaIOEjoQy_kOeggIAggACBgQDA&opi=89978449&cd&psig=AOvVaw2XiIn1HaDQIAQ_-eqjiTs0&ust=1797012673408000
 
 Pinkerton (2026). Onsite Penetration Testing and Social Engineering for Physical Security.
-https://www.pinkerton.com/our-insights/blog/onsite-penetration-testing-and-social-engineering-for-physical-security
+https://www.google.com/url?sa=i&source=web&rct=j&url=https://www.pinkerton.com/our-insights/blog/onsite-penetration-testing-and-social-engineering-for-physical-security?googsrc%3Dai-uk&ved=2ahUKEwjgnNuBuMmYAxWJb0EAHaIOEjoQy_kOeggIAggACBgQDg&opi=89978449&cd&psig=AOvVaw2XiIn1HaDQIAQ_-eqjiTs0&ust=1797012673408000
 
 Association for Computing Machinery (ACM). (2026). The Challenges of Operational Technology Penetration Testing.
-https://dl.acm.org/doi/10.1145/3802592
+https://www.google.com/url?sa=i&source=web&rct=j&url=https://dl.acm.org/doi/10.1145/3802592?googsrc%3Dai-uk&ved=2ahUKEwjgnNuBuMmYAxWJb0EAHaIOEjoQy_kOeggIAggACBgQEA&opi=89978449&cd&psig=AOvVaw2XiIn1HaDQIAQ_-eqjiTs0&ust=1797012673408000
+
 
 ## Additional Research
 
