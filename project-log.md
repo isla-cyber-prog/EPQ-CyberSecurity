@@ -199,9 +199,7 @@ This planning stage helped me organise my research more effectively and develop 
 
 ---
 
-## Literature Review Completed
-
-I completed the first draft of my literature review using six academic and industry sources. While reviewing the literature, I discovered that there is significant debate about whether penetration testing is effective enough to be used as a standalone cyber-security defence. Although several sources strongly supported penetration testing, BitSight (2026) highlighted important limitations, particularly regarding human-focused attacks and the point-in-time nature of penetration testing. This helped me realise that my project is not simply about whether penetration testing is useful, but whether it can be considered the most effective method of protection when compared with other cyber-security measures.
+## Literature Review
 
 ---
 
